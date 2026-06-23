@@ -1,0 +1,13 @@
+{
+  "treat_city": "上海",
+  "control": "除上海外35城",
+  "sample_years": [
+    2006,
+    2022
+  ],
+  "outcome": "co2_emission_mt",
+  "purged_outcome": "co2_covid_purged",
+  "policy_year": 2019,
+  "event_study_base": 2018,
+  "innovation": "Control-group Counterfactual Purging (CCP)"
+}
